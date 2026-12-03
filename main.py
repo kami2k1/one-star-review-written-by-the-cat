@@ -33,11 +33,11 @@ Candidates considered (only the strongest was kept):
   detail and a slightly less universal punchline.
 - C: "One star. His 'quick meeting' lasted three hours. I knocked his
   coffee off the desk at minute two. He still didn't notice me."
-  (123 chars, 22 words) — a classic cat move, but the closing line
+  (125 chars, 23 words) — a classic cat move, but the closing line
   is flatter than A's.
 - D: "One star. I provide the emotional support; he provides a laptop
   I may not sit on. The chair is mine. The meetings are not."
-  (123 chars, 24 words) — good closing beat, but the setup is
+  (122 chars, 24 words) — good closing beat, but the setup is
   wordier and the joke lands softer than A's apology twist.
 
 Run it:
@@ -61,7 +61,9 @@ REVIEW = (
 )
 
 MAX_CHARS = 130
-MAX_WORDS = 30
+# The brief says "roughly 20 words": allow up to 26 so a strong review
+# with a sharp punchline is not cut for two extra words, but no more.
+MAX_WORDS = 26
 
 
 def check(review):
